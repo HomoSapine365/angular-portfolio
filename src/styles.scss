@@ -1,0 +1,60 @@
+html {
+    scroll-behavior: smooth;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.social-icons a {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #00ffff;
+  font-size: 20px;
+
+  border: 1px solid #00ffff;
+  border-radius: 50%;
+
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.4);
+  transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+  background: #00ffff;
+  color: #000;
+}
+
+.animate {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease-out;
+}
+
+.animate.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.glow-card {
+  background: #111;
+  border: 1px solid #00ffff;
+  border-radius: 16px;
+  padding: 25px;
+  min-height: 180px;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.glow-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 
+    0 0 10px rgba(255, 255, 255, 0.6),
+    0 0 25px rgba(255, 255, 255, 0.4),
+    0 0 45px rgba(0, 255, 255, 0.4);
+}

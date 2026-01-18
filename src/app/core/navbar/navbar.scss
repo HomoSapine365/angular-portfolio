@@ -1,0 +1,31 @@
+.nav-link {
+    padding: 10px 0;
+}
+
+.nav-link.active {
+    color: #00ffff !important;
+    font-weight: 600;
+}
+
+.navbar {
+  background: rgba(0, 0, 0, 0.4) !important;
+  backdrop-filter: blur(10px);
+  transition: background 0.3s ease;
+}
+
+.brand-name {
+  font-size: 1.6rem;          
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: default;
+  user-select: none;
+}
+
+.brand-first {
+  color: #ffffff;
+  margin-right: 6px;          
+}
+
+.brand-last {
+  color: #00ffff;             
+}
